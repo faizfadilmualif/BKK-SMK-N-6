@@ -2,8 +2,6 @@
 
 **BKK-SMK-N-6** adalah aplikasi mobile berbasis Android yang dikembangkan menggunakan bahasa pemrograman Kotlin untuk mendukung layanan Bursa Kerja Khusus (BKK) di SMK Negeri 6.
 
-🔗 **Link Repository:** https://github.com
-
 ## Fitur Utama
 * **Informasi Lowongan Kerja**: Menampilkan daftar lowongan kerja terbaru yang bekerja sama dengan BKK SMK N 6.
 * **Pendaftaran & Informasi Pelamar**: Memudahkan siswa maupun alumni dalam mengakses informasi rekrutmen.
